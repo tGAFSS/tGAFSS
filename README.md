@@ -1,24 +1,15 @@
 <h1>👋 About me</h1>
 <h2>🎮 How it all started</h2>
 <p>
-  My journey into programming started in late 2021, when I began creating projects
-  on Roblox. At first, it was just a hobby. I enjoyed creating powers, animations,
-  and systems. Over time, I became more and more interested in programming and
-  started taking it more seriously.
+  My journey into programming started in late 2021, when I began creating projects on Roblox. At first, it was just a hobby. I enjoyed creating powers, animations, and systems. Over time, I became more and more interested in programming and started taking it more seriously.
 </p>
 <h2>🎓 Growth</h2>
 <p>
-  Roblox was where I first learned programming logic and started building my
-  foundation as a programmer. In February 2026, I enrolled in the
-  <strong>Technical Course in Web Development (Informática para Internet)</strong>
-  at Etec in Praia Grande, Brazil, where I expanded my knowledge and started
-  working with various technologies related to web development.
+  Roblox was where I first learned programming logic and started building my foundation as a programmer. In February 2026, I enrolled in the <strong>Technical Course in Web Development (Informática para Internet)</strong> at Etec in Praia Grande, Brazil, where I expanded my knowledge and started working with various technologies related to web development.
 </p>
 <h2>🎯 Current focus</h2>
 <p>
-  My main focus is now <strong>web development</strong>. I'm more experienced
-  in <strong>front-end</strong> and also have knowledge of <strong>back-end</strong>,
-  always looking to improve my skills and turn ideas into functional projects.
+  My main focus is now <strong>web development</strong>. I'm more experienced in <strong>front-end</strong> and also have knowledge of <strong>back-end</strong>, always looking to improve my skills and turn ideas into functional projects.
 </p>
 <h2>🛠️ Technical skills</h2>
 <div>
@@ -41,7 +32,4 @@
   <img height="170px" align="top" alt="Most Used Skills" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devGAFSS&theme=tokyonight&layout=normal&custom_title=Most%20Used%20Skills&langs_count=4&card_width=400"/>
 </div>
 <h2>💡 Fun fact</h2>
-<blockquote>
-  It all started with creating powers on Roblox for fun, and now it's become
-  the foundation of my journey as a programmer. 🎮➡️💻
-</blockquote>
+<blockquote>It all started with creating powers on Roblox for fun, and now it's become the foundation of my journey as a programmer. 🎮➡️💻</blockquote>
