@@ -28,8 +28,8 @@
 </div>
 <h2>📊 GitHub Stats</h2>
 <div>
-  <img height="170px" align="top" alt="Overview" src="https://github-readme-stats.vercel.app/api?username=devGAFSS&show_icons=true&theme=tokyonight&include_all_commits=true&custom_title=Overview&locale=en&card_width=400"/>
-  <img height="170px" align="top" alt="Most Used Skills" src="https://github-readme-stats.vercel.app/api/top-langs/?username=devGAFSS&theme=tokyonight&layout=normal&custom_title=Most%20Used%20Skills&langs_count=4&card_width=400"/>
+  <img height="170px" align="top" alt="Overview" src="https://github-readme-stats.vercel.app/api?username=tGAFSS&show_icons=true&theme=tokyonight&include_all_commits=true&custom_title=Overview&locale=en&card_width=400"/>
+  <img height="170px" align="top" alt="Most Used Skills" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tGAFSS&theme=tokyonight&layout=normal&custom_title=Most%20Used%20Skills&langs_count=4&card_width=400"/>
 </div>
 <h2>💡 Fun fact</h2>
 <blockquote>It all started with creating powers on Roblox for fun, and now it's become the foundation of my journey as a programmer. 🎮➡️💻</blockquote>
