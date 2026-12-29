@@ -1,17 +1,21 @@
 <h1>👋 About me</h1>
-<h2>🎮 How it all started</h2>
+<p>Hey! I'm a Brazilian programming student from Praia Grande, São Paulo, currently studying web development and always looking for something new to learn.</p>
+<h2>🎮 My journey into programming</h2>
 <p>
-  My journey into programming started in late 2021, when I began creating projects on Roblox. At first, it was just a hobby. I enjoyed creating powers, animations, and systems. Over time, I became more and more interested in programming and started taking it more seriously.
+  My journey started back in late 2021, when I began creating projects on Roblox. What started as a hobby quickly became something I was genuinely interested in. I spent a lot of time creating powers, animations, and game systems, and that's where I actually learned the basics of programming logic and started developing my skills.
 </p>
-<h2>🎓 Growth</h2>
+<p>Even today, I occasionally go back to Roblox to work on projects, experiment with ideas, and relive a bit of where it all started.</p>
+<h2>🎓 Education</h2>
 <p>
-  Roblox was where I first learned programming logic and started building my foundation as a programmer. In February 2026, I enrolled in the <strong>Technical Course in Web Development (Informática para Internet)</strong> at Etec in Praia Grande, Brazil, where I expanded my knowledge and started working with various technologies related to web development.
+  In February 2026, I started the <strong>Technical Course in Internet Computing (Informática para Internet)</strong> at <strong>Etec in Praia Grande, Brazil</strong>.
+  This has been an important step in my journey, helping me expand my knowledge and gain experience with different technologies, especially those related to web development.
 </p>
-<h2>🎯 Current focus</h2>
+<h2>💻 What I'm learning and working on</h2>
 <p>
-  My main focus is now <strong>web development</strong>. I'm more experienced in <strong>front-end</strong> and also have knowledge of <strong>back-end</strong>, always looking to improve my skills and turn ideas into functional projects.
+  I'm currently exploring different areas of software development, with a focus on web technologies. I'm interested in both <strong>front-end</strong> and <strong>back-end</strong> development, still figuring out which path I enjoy the most.
 </p>
-<h2>🛠️ Technical skills</h2>
+<p>I enjoy learning how things work behind the scenes, building projects from scratch, solving problems, and putting what I learn into practice.</p>
+<h2>🛠️ Technologies I've worked with</h2>
 <div>
   <img width="40px" title="Luau (Roblox)" alt="Luau (Roblox)" src="https://raw.githubusercontent.com/luau-lang/site/master/logo.svg"/>
   <img width="35px" title="HTML" alt="HTML" src="https://www.w3.org/html/logo/downloads/HTML5_Badge.svg"/>
@@ -31,5 +35,5 @@
   <img height="170px" align="top" alt="Overview" src="https://github-readme-stats.vercel.app/api?username=tGAFSS&show_icons=true&theme=tokyonight&include_all_commits=true&custom_title=Overview&locale=en&card_width=400"/>
   <img height="170px" align="top" alt="Most Used Skills" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tGAFSS&theme=tokyonight&layout=normal&custom_title=Most%20Used%20Skills&langs_count=4&card_width=400"/>
 </div>
-<h2>💡 Fun fact</h2>
-<blockquote>It all started with creating powers on Roblox for fun, and now it's become the foundation of my journey as a programmer. 🎮➡️💻</blockquote>
+<h2>💡 A little fun fact</h2>
+<blockquote>I got into programming by making random powers and systems on Roblox. Funny how a hobby can turn into something much bigger. 🎮➡️💻</blockquote>
